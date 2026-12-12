@@ -6,19 +6,20 @@ packages:
 
 # Every version below was checked against the npm registry on 2026-10-25.
 catalog:
-  nuxt: ^4.6.2
-  '@nuxt/kit': ^4.6.2
-  '@nuxt/schema': ^4.6.2
-  vue: ^3.5.44
-  '@nuxtjs/color-mode': ^4.0.1
-  tailwindcss: ^4.3.3
-  '@tailwindcss/vite': ^4.3.3
-  wrangler: ^4.152.0
-  # Classic TypeScript 6: vue-tsc patches the JS compiler, which the native
-  # TypeScript 7 does not ship. Move to 7.x when vue-tsc supports it.
+  nuxt: ^4.7.1
+  '@nuxt/kit': ^4.7.1
+  '@nuxt/schema': ^4.7.1
+  vue: ^3.5.47
+  '@nuxtjs/color-mode': ^4.2.0
+  tailwindcss: ^4.3.5
+  '@tailwindcss/vite': ^4.3.5
+  wrangler: ^4.173.1
+  # TypeScript 7.x is the native port and ships no JS compiler API, so vue-tsc
+  # cannot run on it. Hold 6.0.3 until vue-tsc supports TS 7.
+  # https://devblogs.microsoft.com/typescript/announcing-typescript-7-0/
   typescript: ^6.0.3
-  vue-tsc: ^3.3.13
-  vite-plus: ^1.4.0
+  vue-tsc: ^3.4.1
+  vite-plus: ^1.10.0
 
 # Nuxt 4.5+ runs on unhead v3. Keep one copy on the release that fixed the
 # Cloudflare preset build break (nuxt/nuxt#35670).
@@ -34,6 +35,6 @@ allowBuilds:
   workerd: true
 
 minimumReleaseAgeExclude:
-  - '@voidzero-dev/vite-plus-core@1.4.0'
-  - vite-plus@1.4.0
-  - knip@6.43.0
+  - '@voidzero-dev/vite-plus-core@1.10.0'
+  - vite-plus@1.10.0
+  - knip@6.55.0
