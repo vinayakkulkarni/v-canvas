@@ -62,7 +62,7 @@
     "defu": "^6.1.7"
   },
   "devDependencies": {
-    "@nuxt/module-builder": "^1.0.3",
+    "@nuxt/module-builder": "^1.0.4",
     "@nuxt/schema": "catalog:",
     "nuxt": "catalog:",
     "typescript": "catalog:",
