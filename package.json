@@ -44,7 +44,7 @@
     "knip": "^6.55.0",
     "lint-staged": "^17.7.0",
     "release-it": "^21.2.0",
-    "typescript": "^6.0.3",
+    "typescript": "^7.0.2",
     "vite-plus": "^1.10.0"
   },
   "devEngines": {
